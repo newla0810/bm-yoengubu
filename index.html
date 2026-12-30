@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>교육연구부 업무 절차(부서용)</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect x=%223%22 y=%225%22 width=%2226%22 height=%2224%22 rx=%225%22 fill=%22%231F3F7A%22/%3E%3Crect x=%223%22 y=%225%22 width=%2226%22 height=%228%22 rx=%225%22 fill=%22%23A8480A%22/%3E%3Crect x=%223%22 y=%2210%22 width=%2226%22 height=%223%22 fill=%22%23A8480A%22/%3E%3Cpath d=%22M10 2.5v5M22 2.5v5%22 stroke=%22%231F3F7A%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M10.5 20.5l4 4 7.5-8%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%223.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
 <link rel="alternate icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADQElEQVR4AcxTW0gUYRQ+s+raruu6eWG9LGogWrr1UtFDEEG59FKPYRB0MQqiRBPspmZEaxfLjIRolaRcVwgflnqIMMoLYdaDPiRBUu6CRZBCl21Tc6Y5g//wz+jOv+puNez5z3f+8813vvlnRwf/+GIayNpaZcvZcnoAAzHLL3KQi4GYxWcaiOVjSoDjNmFImKEocRbBZxoQgDORmTQme+pMc2is5pGaaYAQo5XnGRAAuNrthTebim2Buw4LXxw3cA7mLsSdO4yCViBnjg6IUQO1arbZm1Cb9EhWGLjn0NubHen+wtix49aYSaNBN80R4lIzaqBWUdz7MtTGGbSWwsCEYK1J1X2z0YQ4mJFLGsubKkBzaIw01P4iWGsRk1AYSOCCu0iD5IKYMUiEAJjhB6wWMdkPlVl8ExfcSd+rMDDLcXq6iThDNwHVBhecNbRAuohxTytYfPUMhYGVXEBRaw1aak89I+oDWUb/LwMng+XwN4I+laicQHKSEUzGeHpOSBxxA+sKsuC5uxIGu07BhrU5IQeTRkQN5K+ywv2GA2A2rQCjQQ+OzWvInJA5YgayM5PB01gKSYkGadivqRlwPxyUsNYStoHcrJSQOmnJidBxvRRSLAkSZ2r6N+yragPf+KRUay1hGXBd3Cu+1xPQdeuI/IRE1GI2gOdGKdjSLdIWzwtwtM4DL4fHpJq1MA3gkRbPvcv19mzooI45QXzP7Q0HIS87TZ5T4XwAT1+8lWsWYBr4+j0Ifa9HZZ2ivAzJhDXVDG1X9oM9P1PuVTd6wds9LNfhAKYBFDl2vhNGRj8hlAJN9HZUwkbqM7vqegLt3kGpv5glLAN4CnsqWhUm4vWx8pw7nX3Q7O6R68UAtYHPoW5eyARyPY9egfP2Y4ThhmKGwoAgwBBoXMTEm3cfJVa/+N84c80r4XAX9QyFAeD5BpYQmthd5oKS8hY4XOMGQVRk3UP6IpWf5eAyqTErDPj7L3WLpCZsaEUgOA0DQx/gp5i1eAv0Loz3OJ/R+woD2PD3OssFXigSH61VrH1iLPfnQy3UFLXr1GLzDCDB31c/4uutP+TrceaKwS0zclELNVFbHQsaUJOiWUfdAMv8HwAAAP//KAmp9QAAAAZJREFUAwAOl29QJ++UtAAAAABJRU5ErkJggg==">
@@ -10,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* 배치: 위 메뉴 6개. 본문은 줄 목록(날짜 · 단계 · 완료)과 큰 단계 묶음, 단계를 누르면 오른쪽에서 상세가 열림 */
+/* 배치: 위 메뉴 5개. 본문은 줄 목록(날짜 · 단계 · 완료)과 큰 단계 묶음, 단계를 누르면 오른쪽에서 상세가 열림 */
 :root{
   --bg:#F3F5F8; --panel:#FFFFFF; --ink:#172033; --sub:#515C70; --line:#D6DCE6; --seg:#E4E8EF;
   --accent:#1F3F7A; --accent-tint:#E3EAF6; --hot:#A8480A; --hot-tint:#FCEBDB;
@@ -171,7 +172,12 @@ textarea.in1{padding:8px 10px;min-height:96px;resize:vertical}
 .edbox{border:1px solid var(--accent);border-radius:10px;padding:12px 14px;margin:6px 0 4px}.edbox .acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .opt{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:14px;color:var(--ink);line-height:1.5}.opt input{margin-top:5px}.form label.opt{flex-direction:row;font-size:14px;color:var(--ink)}.opt small{display:block;color:var(--sub);font-size:12.5px}
 .form{display:flex;flex-direction:column;gap:12px}.form label{font-size:13px;color:var(--sub);display:flex;flex-direction:column;gap:4px}
-.pwbox{position:fixed;inset:0;background:rgba(15,20,35,.45);z-index:30;display:flex;align-items:center;justify-content:center;padding:20px}.pwbox .card{width:360px;max-width:100%;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.lock{flex:1 1 auto;display:flex;justify-content:center;align-items:flex-start;padding:9vh 20px 40px;overflow:auto}.lock[hidden],#lock-x[hidden]{display:none}.lock .card{width:420px;max-width:100%;padding:26px 28px;word-break:keep-all}
+body.locked nav.tabs,body.locked .top-r{visibility:hidden}
+.pname{display:inline-flex;align-items:center;min-height:32px;padding:3px 11px;border-radius:7px;background:var(--bg);border:1px solid var(--line);font-size:14.5px}
+.two.half{gap:12px}.two.half>*{flex:1 1 180px}
+.im-g{display:flex;gap:9px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}.im-g>input{margin-top:6px}.im-g>div{flex:1;min-width:0}.im-g label{flex-direction:row!important;font-size:15px!important;color:var(--ink)!important;font-weight:500}.im-g .more>summary{font-size:13px}.im-g ul{margin:4px 0 6px;padding-left:18px;font-size:13.5px;max-height:260px;overflow:auto}.im-g li{padding:2px 0}
+.im-bar{height:8px;border-radius:4px;background:var(--seg);overflow:hidden}.im-bar i{display:block;height:100%;background:var(--accent)}
 .gd.est{color:color-mix(in srgb,var(--sub) 62%,var(--panel))}.gd.fx{color:var(--accent);font-weight:700}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 18px;border-radius:8px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
 .toast.show{opacity:1}
@@ -181,18 +187,18 @@ textarea.in1{padding:8px 10px;min-height:96px;resize:vertical}
 </head>
 <body>
 <header class="top"><div class="top-in"><strong>교육연구부 업무 절차</strong>
-  <nav class="tabs" id="tabs" aria-label="메뉴"><a href="#week">이번 주</a><a href="#areas">업무별 절차</a><a href="#meeting">협의록·학관위</a><a href="#find">찾기</a><a href="#programs">업무 프로그램</a><a href="#settings">설정</a></nav>
+  <nav class="tabs" id="tabs" aria-label="메뉴"><a href="#week">이번 주</a><a href="#areas">업무별 절차</a><a href="#meeting">협의록·학관위</a><a href="#find">찾기</a><a href="#settings">설정</a></nav>
   <div class="top-r"><span id="quick" style="display:flex;gap:6px"></span><label for="year">학년도</label><select id="year"></select><button type="button" class="btn" id="edit-btn" hidden>수정하기</button></div></div></header>
 <div class="banner" id="banner" hidden></div>
 <div class="editbar" id="editbar" hidden><span><b>수정 중입니다.</b> 고친 내용은 칸마다 ‘저장’을 눌러야 저장됩니다.</span><button type="button" class="btn sm" data-editoff="1">수정 완료</button></div>
 
 <div class="loading" id="loading" hidden role="status" aria-live="polite"><div class="ld-msg" id="ld-msg">자료를 불러오는 중입니다</div><div class="ld-act" id="ld-act" hidden><button type="button" class="btn solid" id="ld-retry">다시 시도</button></div><div class="ld-list" id="ld-list" aria-hidden="true"><div class="ld-row"><i></i><span><b style="width:46%"></b><em style="width:22%"></em></span><u></u></div><div class="ld-row"><i></i><span><b style="width:62%"></b><em style="width:30%"></em></span><u></u></div><div class="ld-row"><i></i><span><b style="width:38%"></b><em style="width:18%"></em></span><u></u></div><div class="ld-row"><i></i><span><b style="width:54%"></b><em style="width:26%"></em></span><u></u></div><div class="ld-row"><i></i><span><b style="width:44%"></b><em style="width:20%"></em></span><u></u></div><div class="ld-row"><i></i><span><b style="width:58%"></b><em style="width:28%"></em></span><u></u></div></div></div>
+<div class="lock" id="lock" hidden><form class="card form" id="lock-form"><h2 style="font-size:21px" id="lock-t">암호를 넣어 주세요</h2><div class="sub" id="lock-s"></div><label for="lock-in">암호<input class="in1" id="lock-in" type="password" autocomplete="off"></label><div class="hot" id="lock-err" role="alert" style="font-size:13px;min-height:20px"></div><div style="display:flex;gap:8px"><button type="submit" class="btn solid" id="lock-ok">열기</button><button type="button" class="btn" id="lock-x" hidden>취소</button></div></form></div>
 <main id="main">
   <section class="view" id="v-week"><div id="week-hero"></div><details class="more" id="week-past" hidden></details><div class="two" id="week-two"></div><details class="more" id="week-more"></details><div class="card" id="flow"></div></section>
   <section class="view" id="v-areas"><div class="area-wrap"><div class="side" id="side"></div><div class="area-main"><div class="hl" id="area-head"></div><div class="acc" id="acc"></div></div></div></section>
   <section class="view" id="v-meeting"><div class="area-wrap"><div class="rail" id="m-rail"></div><div class="area-main" id="m-main"></div></div></section>
   <section class="view" id="v-find"><div class="form"><label for="q">메시지, 단계, 프로그램, 협의록·학관위 안건을 한 번에 찾습니다<input class="search" id="q" type="search" placeholder="예: 인쇄, 분할점수, 결시"></label><div class="chips" id="f-chips"></div></div><div class="two"><div class="list" id="f-list"></div><div id="f-prev"></div></div></section>
-  <section class="view" id="v-programs"><div class="hl"><h2>업무 프로그램</h2><span class="sub">‘폴더 열기’를 누르면 드라이브 폴더가 열립니다. 프로그램 파일은 내려받아 실행합니다</span></div><div class="chips" id="p-chips"></div><div id="p-body" style="display:flex;flex-direction:column;gap:22px"></div></section>
   <section class="view" id="v-settings"><div class="area-wrap"><div class="rail" id="s-rail"></div><div class="area-main" id="s-main"></div></div></section>
 </main>
 <aside class="drawer" id="drawer" aria-live="polite"></aside>
@@ -212,7 +218,7 @@ var SAMPLE = /*__SAMPLE__*/null;
 var $ = function(id){ return document.getElementById(id); };
 var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
 var DAYS = ['일','월','화','수','목','금','토'], DAY = 86400000;
-var D = {}, S = { year: null, area: null, round: {}, sel: null, month: null, fkind: '', fsel: null, parea: '', spage: '일정', edit: false, form: null, fe: null, wk: 0, fold: false, jump: false, me: null, ddel: null, wv: 'area' };
+var D = {}, S = { year: null, area: null, round: {}, sel: null, month: null, fkind: '', fsel: null, spage: '일정', edit: false, form: null, fe: null, wk: 0, fold: false, jump: false, me: null, ddel: null, wv: 'area' };
 var steps, msgs, progs, bases, adjs, duty, etc, meet, plans, doneSet, doneDay = {}, startSet = {}, occ, accounts, AREA = {}, AORDER = [];
 var LANES = ['정기시험', '수행평가', '방과후학교', '최성보', '그 밖에'];
 function colorOf(a){ return (AREA[a] && AREA[a].color) || '#64748B'; }
@@ -220,6 +226,12 @@ function adot(a){ return '<i class="adot" style="background:' + esc(colorOf(a)) 
 function annual(a){ return !!(AREA[a] && AREA[a].cycle === '연간'); }
 var toastT = 0;
 function toast(t){ var el = $('toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function(){ el.classList.remove('show'); }, Math.min(7000, Math.max(2200, 1000 + String(t).length * 75))); }
+/* 암호: 처음 열 때 한 번 묻고 이 컴퓨터에 기억해 둠. 브라우저가 저장을 막아 두었으면 창을 닫을 때까지만 기억함.
+   연구부 암호로 열면 보기·복사·완료 표시만, 관리자 암호로 열면(S.adm) 내용 수정·자료 파일 넣기·계정 보기까지 됨. 막는 일은 Code.gs가 하고, 화면은 쓸 수 없는 단추를 감춤 */
+function canEdit(){ return !CONFIG.ENDPOINT || !!S.adm; }
+function roleOf(j){ return !j.ok ? '' : j.role || (j.edit ? 'edit' : ''); }   // 예전 Code.gs는 role 없이, 암호가 맞으면 edit만 켜서 보냄
+function edHint(){ return '<div class="sub">' + (canEdit() ? '고치려면 ‘수정하기’를 누르세요.' : '내용은 관리자 암호로 열었을 때만 고칠 수 있습니다.') + '</div>'; }
+var PW = ''; function curPw(){ return PW || store.get('proc-edit'); } function keepPw(v){ PW = v; store.set('proc-edit', v); }
 var store = { get: function(k){ try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }, set: function(k, v){ try { localStorage.setItem(k, v); } catch (e) {} } };
 
 /* ---------- 자료 ---------- */
@@ -301,7 +313,7 @@ function markLocal(o, state, checks){ var v = D['완료 기록']; if (!v || !v.l
   v.slice(1).forEach(function(r){ if (String(r[cy]) === S.year && String(r[cr] == null ? '' : r[cr]) === rname(o) && r[cs] === o.step['단계 이름']) hit = r; });
   if (!hit){ if (!state && !checks) return; hit = hd.map(function(){ return ''; }); hit[cy] = S.year; hit[cr] = rname(o); hit[cs] = o.step['단계 이름']; v.push(hit); }
   hit[cd] = state; hit[cw] = state ? iso(today()) : ''; if (checks !== undefined) hit[cc] = checks; }
-function edTog(st){ return S.edit ? '<button type="button" class="btn sm solid" data-editoff="1"' + (st ? ' style="' + st + '"' : '') + '>수정 완료</button>' : '<button type="button" class="btn sm" data-editon="1"' + (st ? ' style="' + st + '"' : '') + '>수정하기</button>'; }
+function edTog(st){ return !canEdit() ? '' : S.edit ? '<button type="button" class="btn sm solid" data-editoff="1"' + (st ? ' style="' + st + '"' : '') + '>수정 완료</button>' : '<button type="button" class="btn sm" data-editon="1"' + (st ? ' style="' + st + '"' : '') + '>수정하기</button>'; }
 var isMulti = function(o){ return !!(o.start && o.end && +o.end !== +o.start); };
 /* 하는 일 체크: 완료 기록 탭 '체크' 칸에 줄마다 O/X로 적음(예 OXO). 하는 일의 줄 수가 달라지면 그 체크는 버림 */
 var chkSet = {}, doneQ = Promise.resolve();
@@ -346,7 +358,7 @@ function renderWeek(){
   var pe = $('week-past'); pe.hidden = !(past.length && S.wk === 0);
   if (!pe.hidden){ pe.open = !!S.pastOpen; pe.innerHTML = '<summary>지난 2주 미완료 ' + past.length + '건<small>날짜를 정했거나 체크를 시작한 일 가운데 마감이 지난 것 · ' + md(new Date(+mon0 - 14 * DAY)) + ' ~ ' + md(new Date(+mon0 - 3 * DAY)) + '</small></summary><div style="margin-top:8px">' + listHtml(past, { area: true, month: true }) + '</div>'; } else pe.innerHTML = '';
   $('week-hero').innerHTML = '<h2>' + (t.getUTCMonth()+1) + '월 ' + t.getUTCDate() + '일 ' + DAYS[t.getUTCDay()] + '요일</h2><div style="margin-top:4px;font-size:16px">' +
-    (next ? '<span class="hot">' + esc(next.round) + ' 정기시험까지 ' + Math.round((next.start - t) / DAY) + '일</span> ' : '') + '<span class="sub">· 이번 주 남은 일 ' + left + '건' + (past.length ? ' · 지난 2주 미완료 ' + past.length + '건' : '') + '</span></div>' +
+    (next ? '<span class="hot">' + esc(next.round) + ' 정기시험까지 ' + Math.round((next.start - t) / DAY) + '일</span> <span class="sub">·</span> ' : '') + '<span class="sub">이번 주 남은 일 ' + left + '건' + (past.length ? ' · 지난 2주 미완료 ' + past.length + '건' : '') + '</span></div>' +
     '<div class="wknav"><button type="button" class="btn sm" data-wk="-1">◀ 이전 주</button><button type="button" class="btn sm' + (S.wk === 0 ? ' solid' : '') + '" data-wk="0">이번 주로</button><button type="button" class="btn sm" data-wk="1">다음 주 ▶</button>' +
     (S.wk !== 0 ? '<span class="sub">' + md(w0.a) + ' 주부터 3주를 보고 있습니다</span>' : '') +
     '<span class="seg" role="group" aria-label="보는 방식"><button type="button" data-wv="area" aria-pressed="' + (S.wv !== 'time') + '" title="같은 업무끼리 모아서 봅니다">업무별</button><button type="button" data-wv="time" aria-pressed="' + (S.wv === 'time') + '" title="업무를 섞어 먼저 할 일부터 봅니다">시기순</button></span></div>';
@@ -458,15 +470,21 @@ function renderAreas(){
 function sideBtn(a){ return '<button type="button" data-area="' + esc(a) + '" aria-pressed="false">' + esc(a) + '</button>'; }
 
 /* ---------- 상세 ---------- */
+function whoOf(m){ return m['보낸 사람'] && m['받는 사람'] ? m['보낸 사람'] + ' → ' + m['받는 사람'] : m['보낸 사람'] || m['받는 사람'] || ''; }
+/* 메시지는 보낸 날이 가까운 것부터(날짜가 없으면 맨 뒤). 넷 이상이면 둘만 펴 두고 나머지는 접음 */
+function sentNo(m){ var t = /(\d{4})\D+(\d{1,2})(?:\D+(\d{1,2}))?/.exec(m['보낸 날(참고)'] || ''); return t ? +t[1] * 10000 + +t[2] * 100 + +(t[3] || 0) : 0; }
+function msgList(ms){ ms = ms.slice().sort(function(a, b){ return sentNo(b.m) - sentNo(a.m) || a.i - b.i; });
+  var cut = ms.length > 3 ? 2 : ms.length, rest = ms.slice(cut), row = function(v){ return msgRow(v.m, v.i); };
+  return ms.slice(0, cut).map(row).join('') + (rest.length ? '<details class="more" style="margin-top:8px"' + (rest.some(function(v){ return v.i === S.me; }) ? ' open' : '') + '><summary>지난 메시지 ' + rest.length + '건 더 보기</summary>' + rest.map(row).join('') + '</details>' : ''); }
 function msgRow(m, i){ if (S.edit && S.me === i) return msgForm(m, m['영역'], m['연결 단계']);
-  return '<details class="mb"><summary class="mrow"><span class="g"><strong style="font-weight:500">' + esc(m['제목']) + '</strong><small>' + esc([m['보낸 날(참고)'], m['받는 사람'], m['첨부·비고']].filter(Boolean).join(' · ')) + '</small></span>' + (S.edit ? '<button type="button" class="mini" data-me="' + i + '">수정하기</button>' : '') + '<button type="button" class="btn" data-copy="' + i + '">복사</button></summary><pre>' + esc(m['본문']) + '</pre></details>'; }
+  return '<details class="mb"><summary class="mrow"><span class="g"><strong style="font-weight:500">' + esc(m['제목']) + '</strong><small>' + esc([m['보낸 날(참고)'], whoOf(m), m['첨부·비고']].filter(Boolean).join(' · ')) + '</small></span>' + (S.edit ? '<button type="button" class="mini" data-me="' + i + '">수정하기</button>' : '') + '<button type="button" class="btn" data-copy="' + i + '">복사</button></summary><pre>' + esc(m['본문']) + '</pre></details>'; }
 /* 메시지 수정하기·더하기 틀. m이 없으면 새 메시지 */
 function msgForm(m, area, step){
   m = m || {}; var ops = steps.filter(function(x){ return x['영역'] === area; }).map(function(x){ return x['단계 이름']; }); if (step && ops.indexOf(step) < 0) ops.unshift(step);
   return '<div class="edbox form"><strong>' + (m['제목'] ? '메시지 수정하기' : '메시지 더하기') + '</strong><label>제목<input class="in1" id="me-t" type="text" value="' + esc(m['제목'] || '') + '"></label>' +
     '<label>붙일 단계<select class="in1" id="me-s">' + ops.map(function(x){ return '<option' + (x === step ? ' selected' : '') + '>' + esc(x) + '</option>'; }).join('') + '</select></label>' +
-    '<div class="two"><label>받는 사람<input class="in1" id="me-r" type="text" value="' + esc(m['받는 사람'] || '') + '" placeholder="예: 전체 교사, 교과팀장"></label><label>보낸 날(참고)<input class="in1" id="me-d" type="text" value="' + esc(m['보낸 날(참고)'] || '') + '" placeholder="예: 2026. 11. 9."></label></div>' +
-    '<label>첨부·비고<input class="in1" id="me-n" type="text" value="' + esc(m['첨부·비고'] || '') + '"></label>' +
+    '<div class="two half"><label>보낸 사람<input class="in1" id="me-f" type="text" value="' + esc(m['보낸 사람'] || '') + '"></label><label>받는 사람<input class="in1" id="me-r" type="text" value="' + esc(m['받는 사람'] || '') + '" placeholder="예: 전체 교사, 교과팀장"></label></div>' +
+    '<div class="two half"><label>보낸 날(참고)<input class="in1" id="me-d" type="text" value="' + esc(m['보낸 날(참고)'] || '') + '" placeholder="예: 2026. 11. 9."></label><label>첨부·비고<input class="in1" id="me-n" type="text" value="' + esc(m['첨부·비고'] || '') + '"></label></div>' +
     '<label>본문<textarea class="in1" id="me-b" style="min-height:260px">' + esc(m['본문'] || '') + '</textarea></label><div class="sub" style="font-size:12.5px">학생 이름, 받는 사람 명단, 전화번호는 적지 않습니다.</div>' +
     '<div class="acts"><button type="button" class="btn solid" data-save="msg">저장</button><button type="button" class="btn" data-me="">취소</button>' + (m['제목'] ? '<button type="button" class="btn" data-save="msghide">이 메시지 숨기기</button>' : '') + '</div></div>';
 }
@@ -474,7 +492,9 @@ function dutyOf(role, o){
   var sem = o.round && /^[12]학기/.test(o.round.round) ? o.round.round.slice(0, 3) : (o.start ? (o.start.getUTCMonth() + 1 >= 3 && o.start.getUTCMonth() + 1 <= 7 ? '1학기' : '2학기') : '');
   return role.split(/\s*[·,]\s*/).map(function(r){ var d = duty.filter(function(x){ return x['학년도'] === S.year && x['역할'] === r && (!sem || x['학기'] === sem); })[0]; return d && d['담당자'] ? r + ' ' + d['담당자'] : r; }).join(', ');
 }
-function progBtn(n){ var p = progs.filter(function(x){ return x['이름'] === n; })[0]; return p && p['주소'] ? '<a class="btn solid" target="_blank" rel="noopener" href="' + esc(p['주소']) + '">' + esc(n) + ' 열기</a>' : '<a class="btn" href="#programs" data-prog="' + esc(n) + '">' + esc(n) + '</a>'; }
+/* 프로그램: 주소로 바로 여는 웹앱만 '열기' 단추를 붙임. 파일로 쓰는 프로그램은 담당자가 파일을 받아 두고 쓰므로 이름만 보임(드라이브 폴더 주소는 열지 않음) */
+function webUrl(p){ var u = (p && p['주소']) || ''; return /^https?:\/\//.test(u) && !/^https?:\/\/(drive|docs)\.google\.com\//.test(u) ? u : ''; }
+function progBtn(n){ var u = webUrl(progs.filter(function(x){ return x['이름'] === n; })[0]); return u ? '<a class="btn solid" target="_blank" rel="noopener" href="' + esc(u) + '">' + esc(n) + ' 열기</a>' : '<span class="pname">' + esc(n) + '</span>'; }
 /* 칸 하나씩 수정하기: S.fe = { where: 'step' | 'meet', field, mode: 'lines' | 'text' | 'head' | 'date' | 'pair', lines, lines2 } */
 var LINEF = ['준비할 자료', '하는 일', '나이스 메뉴', '결과물', '주의·메모', '점검 항목'];
 function edb(field, label){ return S.edit ? '<button type="button" class="mini" data-fe="' + esc(field) + '">' + (label || '수정하기') + '</button>' : ''; }
@@ -542,7 +562,7 @@ function renderDrawer(){
   if (S.form === 'step'){ el.innerHTML = x + stepForm(st, o); return; }
   var h = x + (codeOf(o) ? '<button type="button" class="btn x" data-url="1" style="margin-right:8px" title="이 단계를 바로 여는 주소를 복사합니다">URL 복사</button>' : '') + '<div class="hot" style="font-size:13px">' + esc([st['영역'], rname(o), st['묶음'] || st['시점']].filter(Boolean).join(' · ')) + '</div><h3>' + esc(st['단계 이름']) + '</h3>' +
     '<div class="sub">' + esc([o.start ? whenOf(o) : '상시', dutyOf(st['담당 역할'], o), isStart(o) ? '진행 중' : ''].filter(Boolean).join(' · ')) + '</div>' +
-    (o.start && !o.fix ? '<div class="sub" style="font-size:12.5px;margin-top:2px">지난 일정으로 짐작한 예상 날짜입니다. 실제 날짜가 정해지면 ‘날짜 정하기’로 적어 두세요.</div>' : '') +
+    (o.start && !o.fix ? '<div class="sub" style="font-size:12.5px;margin-top:2px">지난 일정으로 짐작한 예상 날짜입니다.' + (canEdit() ? ' 실제 날짜가 정해지면 ‘날짜 정하기’로 적어 두세요.' : '') + '</div>' : '') +
     (S.edit ? '<div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn" data-fe="_date">' + (o.adj ? '날짜 수정하기' : '날짜 정하기') + '</button><button type="button" class="btn" data-fe="_head">이름·담당 수정하기</button><button type="button" class="btn" data-form="step">전체 수정하기</button></div>' : '');
   if (on('_date')) h += dateEd(o);
   if (on('_head')) h += headEd(st);
@@ -558,7 +578,7 @@ function renderDrawer(){
   var ps = String(st['프로그램'] || '').split(',').map(function(v){ return v.trim(); }).filter(Boolean), ls = lines(st['링크·양식']);
   var g1 = sec('먼저 끝낼 일', '먼저 끝낼 일', function(){ return '<div class="hot" style="font-weight:500">' + esc(st['먼저 끝낼 일']) + '</div>'; }, '이 단계를 시작하기 전에 끝나 있어야 하는 일') +
     sec('준비할 자료', '준비할 자료', function(){ return bul(st['준비할 자료']); }) +
-    sec('프로그램', '프로그램', function(){ return '<div class="chips">' + ps.map(progBtn).join('') + '</div>'; }, '업무 프로그램 메뉴에 있는 이름 그대로, 여럿이면 쉼표로 나눠 적습니다') +
+    sec('프로그램', '프로그램', function(){ return '<div class="chips" style="align-items:center">' + ps.map(progBtn).join('') + '</div>'; }, '프로그램 이름을 적습니다. 여럿이면 쉼표로 나눕니다') +
     (function(){ if (!ls.length) return '';
       var rn = o.round ? o.round.round : '', all = hasBase(st) ? roundsFor(st).map(function(r){ return r.round; }) : [];
       var tagOf = function(nm){ var m = /\(([^()]*)\)\s*$/.exec(nm); if (m && (all.indexOf(m[1]) >= 0 || /^[12]학기( [12]차)?$/.test(m[1]))) return m[1]; m = /^([12]학기)\s/.exec(nm); return m ? m[1] : ''; };
@@ -570,7 +590,7 @@ function renderDrawer(){
   var g2 = sec('하는 일', '하는 일', function(){ return lines(st['하는 일']).map(function(t, i){ return '<div class="chk' + (ca[i] ? ' on' : '') + '" data-chk="' + i + '" role="checkbox" aria-checked="' + !!ca[i] + '" tabindex="0"><i></i><span>' + esc(t) + '</span></div>'; }).join(''); }, '', true) +
     sec('나이스 메뉴', '나이스 메뉴', function(){ return '<div class="neis">' + lines(st['나이스 메뉴']).map(function(t){ return '<div>' + esc(t) + '</div>'; }).join('') + '</div>'; });
   var ms = msgs.map(function(m, i){ return { m: m, i: i }; }).filter(function(v){ return v.m['연결 단계'] === st['단계 이름']; });
-  var g3 = ms.length || S.edit ? '<div class="lab" style="margin-top:2px">메시지 ' + ms.length + '건' + (ms.length ? ' · 제목을 누르면 본문' : '') + '</div>' + ms.map(function(v){ return msgRow(v.m, v.i); }).join('') +
+  var g3 = ms.length || S.edit ? '<div class="lab" style="margin-top:2px">메시지 ' + ms.length + '건' + (ms.length ? ' · 제목을 누르면 본문' : '') + '</div>' + msgList(ms) +
     (S.edit ? (S.me === 'new' ? msgForm(null, st['영역'], st['단계 이름']) : '<div style="margin-top:8px"><button type="button" class="btn" data-me="new">메시지 더하기</button></div>') : '') : '';
   var g4 = sec('결과물', '결과물', function(){ return bul(st['결과물']); }, '', true);
   var gl = [['준비', g1], ['하는 일', g2], ['보내기', g3], ['결과물', g4]].filter(function(g){ return g[1]; });
@@ -582,12 +602,12 @@ function renderDrawer(){
   // 아래에 고정되는 단추
   h = '<div class="dbody">' + h + '</div><div class="dfoot"><button type="button" class="done-btn" data-done="' + esc(key(o)) + '" aria-pressed="' + isDone(o) + '">' + (isDone(o) ? '✓ 완료' : '완료로 표시') + '</button>' +
     (cn >= 2 && !isDone(o) ? '<span class="sub" style="font-size:13px">하는 일 ' + ck + '/' + cn + '</span>' : '') +
-    (S.edit ? '<button type="button" class="btn solid" data-editoff="1" style="margin-left:auto">수정 완료</button>' : '<button type="button" class="btn" data-editon="1" style="margin-left:auto">수정하기</button>') + '</div>';
+    (!canEdit() ? '' : S.edit ? '<button type="button" class="btn solid" data-editoff="1" style="margin-left:auto">수정 완료</button>' : '<button type="button" class="btn" data-editon="1" style="margin-left:auto">수정하기</button>') + '</div>';
   el.innerHTML = h; el.scrollTop = fe || S.me != null || S.keep ? keep : 0; S.keep = false; fit(); syncHash();
 }
 var EDITF = [['단계 이름', 'text'], ['묶음', 'combo'], ['시점', 'combo'], ['담당 역할', 'combo'], ['기준일 이름', 'list'], ['시작(일)', 'text'], ['끝(일)', 'text'], ['2학기 시작(일)', 'text'], ['2학기 끝(일)', 'text'], ['회차 구분', 'list'], ['하는 일', 'area'], ['주의·메모', 'area'], ['먼저 끝낼 일', 'text'], ['프로그램', 'text'], ['준비할 자료', 'area'], ['결과물', 'area'], ['나이스 메뉴', 'area'], ['점검 항목', 'area'], ['지난 날짜 메모', 'area']];
 var HINT = { '묶음': ' — 같은 이름끼리 한 덩어리로 묶입니다', '기준일 이름': ' — 예상 날짜를 셀 기준. 시기가 없으면 ‘없음’', '시작(일)': ' — 기준일에서 며칠 떨어진 무렵인지. 앞이면 음수(예: 2주 전 = -14). 예상 날짜로만 쓰이고, 실제 날짜는 회차마다 ‘날짜 정하기’로 적습니다', '시점': ' — 이름 아래에 작게 보이는 말(예: 2주 전, 학기 말)', '끝(일)': ' — 하루짜리면 비워 둡니다', '2학기 시작(일)': ' — 2학기에 간격이 다를 때만. 비우면 위의 시작(일)·끝(일)을 2학기에도 씁니다', '2학기 끝(일)': '',
-  '회차 구분': ' — 어느 회차에 뜨는지. 공통 = 모든 회차 / 1학기만·2학기만 = 그 학기 회차만 / 1차만·2차만 = 이름에 1차·2차가 든 회차만', '하는 일': ' — 한 줄에 하나씩', '프로그램': ' — 업무 프로그램 이름, 여럿이면 쉼표' };
+  '회차 구분': ' — 어느 회차에 뜨는지. 공통 = 모든 회차 / 1학기만·2학기만 = 그 학기 회차만 / 1차만·2차만 = 이름에 1차·2차가 든 회차만', '하는 일': ' — 한 줄에 하나씩', '프로그램': ' — 여럿이면 쉼표' };
 function comboOps(col, area){ var out = [];
   if (col === '묶음') steps.forEach(function(x){ if (x['영역'] === area && x['묶음'] && out.indexOf(x['묶음']) < 0) out.push(x['묶음']); });
   else if (col === '시점'){ out = optList('시점'); steps.forEach(function(x){ if (x['시점'] && out.indexOf(x['시점']) < 0) out.push(x['시점']); }); }
@@ -658,30 +678,20 @@ function renderFind(){
     return '<div class="res' + (S.fsel === i ? ' sel' : '') + '" data-res="' + i + '" tabindex="0" role="button"><span class="k">' + esc(r.k) + '</span><div><div style="font-size:16px;font-weight:700">' + esc(r.t) + '</div><div class="sub" style="font-size:13px">' + esc(r.s) + '</div></div>' + (r.k === '메시지' ? '<button type="button" class="btn" data-copy="' + r.i + '">복사</button>' : '<span></span>') + '</div>'; }).join('') : '<div class="none">찾는 내용이 없습니다. 말을 줄여 보세요.</div>';
   var r = S.fsel != null ? list[S.fsel] : null, p = '';
   if (r && r.k === '메시지' && S.edit && S.me === r.i){ p = '<div class="card">' + msgForm(msgs[r.i], msgs[r.i]['영역'], msgs[r.i]['연결 단계']) + '</div>'; }
-  else if (r && r.k === '메시지'){ var m = msgs[r.i]; p = '<div class="card"><div class="hot" style="font-size:13px">메시지 · ' + esc(m['영역']) + '</div><h3 style="font-size:21px;margin:4px 0">' + esc(m['제목']) + '</h3><div class="sub">' + esc([m['보낸 날(참고)'], m['받는 사람'] ? '받는 사람: ' + m['받는 사람'] : ''].filter(Boolean).join(' · ')) + '</div><pre class="pre">' + esc(m['본문']) + '</pre><button type="button" class="btn solid" data-copy="' + r.i + '">메시지 복사</button>' + (S.edit ? ' <button type="button" class="btn" data-me="' + r.i + '">수정하기</button>' : '') + '</div>'; }
+  else if (r && r.k === '메시지'){ var m = msgs[r.i]; p = '<div class="card"><div class="hot" style="font-size:13px">메시지 · ' + esc(m['영역']) + '</div><h3 style="font-size:21px;margin:4px 0">' + esc(m['제목']) + '</h3><div class="sub">' + esc([m['보낸 날(참고)'], whoOf(m)].filter(Boolean).join(' · ')) + '</div><pre class="pre">' + esc(m['본문']) + '</pre><button type="button" class="btn solid" data-copy="' + r.i + '">메시지 복사</button>' + (S.edit ? ' <button type="button" class="btn" data-me="' + r.i + '">수정하기</button>' : '') + '</div>'; }
   else if (r && r.st){ p = '<div class="card"><div class="hot" style="font-size:13px">단계 · ' + esc(r.st['영역']) + '</div><h3 style="font-size:21px;margin:4px 0">' + esc(r.t) + '</h3><div class="lab">하는 일</div>' + lines(r.st['하는 일']).map(function(t){ return '<div class="chk"><i></i><span>' + esc(t) + '</span></div>'; }).join('') + '<div style="margin-top:12px"><button type="button" class="btn" data-goto="' + esc(r.st['영역']) + '" data-step="' + esc(r.t) + '">업무별 절차에서 보기</button></div></div>'; }
   else if (r && r.mo){ var mm2 = meet.filter(function(x){ return x['월'] === r.mo; })[0];
     p = '<div class="card"><div class="hot" style="font-size:13px">협의록·학관위 · ' + esc(r.mo) + '</div><h3 style="font-size:19px;margin:4px 0;line-height:1.45">' + esc(r.t) + '</h3><div class="sub">' + esc(r.f) + '</div>' +
       '<div class="lab">' + esc(r.mo + ' ' + r.f) + '</div><ul class="bul">' + lines(mm2[r.f]).map(function(t){ return '<li' + (t === r.t ? ' style="font-weight:700"' : '') + '>' + esc(t) + '</li>'; }).join('') + '</ul>' +
       '<div style="margin-top:12px"><button type="button" class="btn" data-mgo="' + esc(r.mo) + '">협의록·학관위에서 ' + esc(r.mo) + ' 보기</button></div></div>'; }
-  else if (r && r.p){ p = '<div class="card"><h3 style="font-size:21px">' + esc(r.t) + '</h3><p class="sub">' + esc(r.p['용도']) + '</p>' + (r.p['주소'] ? '<a class="btn solid" target="_blank" rel="noopener" href="' + esc(r.p['주소']) + '">열기</a>' : '<div class="sub" style="font-size:13px">' + esc(r.p['폴더·파일(2026)']) + '</div>') + '</div>'; }
+  else if (r && r.p){ p = '<div class="card"><h3 style="font-size:21px">' + esc(r.t) + '</h3><p class="sub">' + esc(r.p['용도']) + '</p>' + (function(){ var pg = r.k === '프로그램', u = pg ? webUrl(r.p) : r.p['주소']; return u ? '<a class="btn solid" target="_blank" rel="noopener" href="' + esc(u) + '">열기</a>' : pg ? '<div class="sub" style="font-size:13px">파일로 쓰는 프로그램입니다. 파일이 없으면 연구부장에게 받습니다.</div>' : ''; })() + '</div>'; }
   $('f-prev').innerHTML = p;
 }
 
-/* ---------- 5. 업무 프로그램 ---------- */
-function renderPrograms(){
-  var ps = progs.filter(function(p){ return p['종류'] === '프로그램'; }), areas = []; ps.forEach(function(p){ if (areas.indexOf(p['영역']) < 0) areas.push(p['영역']); });
-  $('p-chips').innerHTML = '<button type="button" data-pa="" aria-pressed="' + (!S.parea) + '">전체 ' + ps.length + '</button>' + areas.map(function(a){ return '<button type="button" data-pa="' + esc(a) + '" aria-pressed="' + (S.parea === a) + '">' + esc(a) + '</button>'; }).join('');
-  $('p-body').innerHTML = areas.filter(function(a){ return !S.parea || a === S.parea; }).map(function(a){
-    var l = ps.filter(function(p){ return p['영역'] === a; });
-    return '<div><h3 style="font-size:18px;margin-bottom:10px">' + esc(a) + ' <span class="sub" style="font-weight:400;font-size:14px">' + l.length + '개</span></h3><div class="grid3">' + l.map(function(p){
-      return '<div class="pc" data-name="' + esc(p['이름']) + '"><div style="display:flex;justify-content:space-between;gap:8px"><strong>' + esc(p['이름']) + '</strong>' + (/학생 자료/.test(p['비고']) ? '<span class="tag">학생 자료 포함</span>' : '') + '</div><p>' + esc(p['용도']) + '</p>' +
-        (p['주소'] ? '<div><a class="btn solid" target="_blank" rel="noopener" href="' + esc(p['주소']) + '">' + (/drive\.google/.test(p['주소']) ? '폴더 열기' : '열기') + '</a></div>' : '<div class="path">' + esc(p['폴더·파일(2026)']) + '</div>') + '</div>'; }).join('') + '</div></div>'; }).join('');
-}
-
-/* ---------- 6. 설정 ---------- */
+/* ---------- 5. 설정 ---------- */
 function renderSettings(){
-  var pages = ['일정', '바로가기', '담당', '계정', '기타 메모', '연결'];
+  var pages = ['일정', '바로가기', '담당', '계정', '기타 메모', '연결'].filter(function(p){ return p !== '계정' || canEdit(); });
+  if (pages.indexOf(S.spage) < 0) S.spage = '일정';
   $('s-rail').innerHTML = pages.map(function(p){ return '<button type="button" data-sp="' + p + '" aria-pressed="' + (p === S.spage) + '">' + p + '</button>'; }).join('');
   var h = '';
   if (S.spage === '일정'){
@@ -698,12 +708,12 @@ function renderSettings(){
         '<div class="two"><label>기준 — 단계의 예상 날짜를 세는 데 쓰려면 고릅니다<select class="in1" id="pl-b">' + BN.map(function(b){ return '<option value="' + b + '">' + (b || '표시만(연간 흐름에만 보임)') + '</option>'; }).join('') + '</select></label><label>연간 흐름' + lsel('', ' id="pl-l"') + '</label></div>' +
         '<div class="two"><label>시작일<input class="in1" id="pl-s" type="date"></label><label>종료일(하루짜리면 비움)<input class="in1" id="pl-e" type="date"></label></div><label>비고<input class="in1" id="pl-m" type="text"></label><div><button type="button" class="btn solid" data-save="planadd">일정 더하기</button></div></div>' +
         '<div class="card form"><h3 style="font-size:18px">' + (+S.year + 1) + '학년도 준비</h3><div class="sub">올해 일정의 이름만 복사해 ' + (+S.year + 1) + '학년도 줄을 만듭니다. 날짜는 비워 두므로 정해지는 대로 적습니다.</div><div><button type="button" class="btn" data-save="planyear">' + (+S.year + 1) + '학년도 줄 만들기</button></div></div>'
-        : '<div class="sub">고치려면 ‘수정하기’를 누르세요.</div>');
+        : edHint());
   } else if (S.spage === '바로가기'){
     var qs = progs.filter(function(p){ return p['종류'] === '바로가기'; });
     h = '<div class="hl"><h2>바로가기</h2><span class="sub">화면 오른쪽 위에 나오는 단추입니다</span>' + edTog('margin-left:auto') + '</div><div class="list" style="overflow-x:auto"><table class="t"><thead><tr><th style="min-width:160px">이름</th><th style="min-width:380px">주소</th>' + (S.edit ? '<th></th>' : '') + '</tr></thead><tbody>' +
       qs.concat(S.edit ? [{ '이름': '', '주소': '', _new: true }] : []).map(function(q, i){ return '<tr><td><input class="in1" type="text" id="qk-n' + i + '" value="' + esc(q['이름']) + '"' + (S.edit ? '' : ' disabled') + (q._new ? ' placeholder="새 단추 이름"' : '') + '></td><td><input class="in1" type="url" id="qk-u' + i + '" value="' + esc(q['주소']) + '"' + (S.edit ? '' : ' disabled') + '></td>' + (S.edit ? '<td><button type="button" class="mini" style="margin:0" data-save="quick" data-qi="' + i + '">' + (q._new ? '더하기' : '저장') + '</button></td>' : '') + '</tr>'; }).join('') +
-      '</tbody></table></div><div class="sub">' + (S.edit ? '이름을 비우고 저장하면 그 단추가 없어집니다.' : '고치려면 ‘수정하기’를 누르세요.') + '</div>';
+      '</tbody></table></div>' + (S.edit ? '<div class="sub">이름을 비우고 저장하면 그 단추가 없어집니다.</div>' : edHint());
   } else if (S.spage === '담당'){
     var ds = duty.filter(function(d){ return d['학년도'] === S.year; }), ny3 = String(+S.year + 1), E = S.edit; ds.forEach(function(d, i){ d._i = i; });
     var din = function(d, f, w){ return '<input class="in1" type="text" value="' + esc(d[f]) + '" aria-label="' + esc(d['학기'] + ' ' + d['역할'] + ' ' + f) + '" data-di="' + d._i + '" data-df="' + f + '"' + (w ? ' style="min-width:' + w + 'px"' : '') + '>'; };
@@ -713,9 +723,9 @@ function renderSettings(){
       (E ? '<div><button type="button" class="btn solid" data-save="duty">고친 담당 저장</button></div><div class="card form"><h3 style="font-size:18px">담당 더하기</h3><div class="two"><label>학기<select class="in1" id="du-s"><option>1학기</option><option>2학기</option></select></label><label>역할' + combo('du-r', optList('담당 역할').filter(function(x){ return !/[·,]| 외$/.test(x); }), '') + '</label></div>' +
         '<div class="two"><label>담당자<input class="in1" id="du-n" type="text"></label><label>맡은 업무<input class="in1" id="du-w" type="text"></label></div><div><button type="button" class="btn solid" data-save="dutyadd">담당 더하기</button></div></div>' +
         (ds.length ? '<div class="card form"><h3 style="font-size:18px">' + ny3 + '학년도 준비</h3><div class="sub">올해 담당을 그대로 복사해 ' + ny3 + '학년도 줄을 만듭니다. 업무분장이 정해지면 바뀐 사람만 고칩니다.</div><div><button type="button" class="btn" data-save="dutyyear">' + ny3 + '학년도 담당 줄 만들기</button></div></div>' : '')
-        : '<div class="sub">고치려면 ‘수정하기’를 누르세요.</div>');
+        : edHint());
   } else if (S.spage === '계정' && CONFIG.ENDPOINT && !D['계정']){
-    h = '<div class="hl"><h2>계정</h2><span class="sub">업무에 쓰는 공용 계정입니다</span></div><div class="card form"><div>계정은 수정 암호를 넣은 사람에게만 보입니다.</div><div><button type="button" class="btn solid" data-sp="연결">수정 암호 넣으러 가기</button></div></div>';
+    h = '<div class="hl"><h2>계정</h2><span class="sub">업무에 쓰는 공용 계정입니다</span></div><div class="card">계정을 불러오지 못했습니다. 새로고침해 보세요.</div>';
   } else if (S.spage === '계정'){
     var AF = ['이름', '쓰는 단계', '아이디', '비밀번호', '비고'], AW = [170, 200, 130, 130, 220];
     h = '<div class="hl"><h2>계정</h2><span class="sub">업무에 쓰는 공용 계정입니다. 밖으로 나가지 않게 해 주세요. 개인 계정은 적지 않습니다</span>' + edTog('margin-left:auto') + '</div><div class="list" style="overflow-x:auto"><table class="t"><thead><tr><th>이름</th><th>쓰는 단계</th><th>아이디</th><th>비밀번호</th><th>비고</th>' + (S.edit ? '<th></th>' : '') + '</tr></thead><tbody>' +
@@ -726,13 +736,52 @@ function renderSettings(){
     h = '<div class="hl"><h2>기타 메모</h2><span class="sub">어느 단계에도 넣기 어려운 내용을 적어 둡니다</span>' + edTog('margin-left:auto') + '</div>' + (S.edit ? '<div class="card form"><label>제목<input class="in1" id="etc-t" type="text"></label><label>시기<input class="in1" id="etc-w" type="text" placeholder="예: 다음 학년도, 2학기"></label><label>내용<textarea class="in1" id="etc-c"></textarea></label><div><button type="button" class="btn solid" data-save="etc">메모 추가</button></div></div>' : '') +
       '<div class="grid3">' + etc.map(function(e){ return '<div class="pc"><span class="sub" style="font-size:12.5px">' + esc([e['시기(자유롭게)'], e['관련 영역(선택)']].filter(Boolean).join(' · ')) + '</span><strong>' + esc(e['제목']) + '</strong><p>' + esc(e['내용']) + '</p></div>'; }).join('') + '</div>';
   } else {
-    h = '<div class="hl"><h2>연결</h2></div><div class="card form"><div>' + (CONFIG.ENDPOINT ? '자료 시트에 연결되어 있습니다.' : '아직 자료 시트에 연결하지 않아 견본 자료를 보여 줍니다. 고친 내용과 완료 표시는 이 화면에서만 보이고 저장되지 않습니다.') + '</div><div><a class="btn" target="_blank" rel="noopener" href="' + esc(CONFIG.SHEET_URL) + '">자료 시트 열기</a></div>' +
-      '<div class="sub">보는 것은 암호 없이 됩니다. 완료 표시, 수정하기, 계정 보기는 수정 암호를 넣어야 합니다.' + (CONFIG.ENDPOINT && store.get('proc-edit') ? (canEdit ? ' 지금 넣어 둔 암호는 확인되었습니다.' : ' 지금 넣어 둔 암호는 맞지 않습니다.') : '') + '</div>' +
-      '<label>수정 암호<input class="in1" id="edit-pw" type="password" autocomplete="off" value="' + esc(store.get('proc-edit')) + '"></label><div><button type="button" class="btn solid" data-save="pw">암호 넣기</button> <button type="button" class="btn" data-save="forget">기억한 암호 지우기</button></div></div>';
+    h = '<div class="hl"><h2>연결</h2>' + edTog('margin-left:auto') + '</div>' +
+      (canEdit() ? '<div class="card form"><div>' + (CONFIG.ENDPOINT ? '자료 시트에 연결되어 있습니다.' : '아직 자료 시트에 연결하지 않아 견본 자료를 보여 줍니다. 고친 내용과 완료 표시는 이 화면에서만 보이고 저장되지 않습니다.') + '</div><div><a class="btn" target="_blank" rel="noopener" href="' + esc(CONFIG.SHEET_URL) + '">자료 시트 열기</a></div></div>' : '') +
+      (CONFIG.ENDPOINT ? '<div class="card form"><h3 style="font-size:18px">암호</h3><div>' +
+        (canEdit() ? '지금 <b>관리자 암호</b>로 열려 있습니다. 내용 수정, 자료 파일 넣기, 계정 보기가 됩니다.' : '지금 <b>연구부 암호</b>로 열려 있습니다. 보기, 메시지 복사, 완료 표시가 됩니다. 내용을 고치려면 관리자 암호로 엽니다.') + '</div>' +
+        '<div>한 번 넣은 암호는 이 컴퓨터에 기억해 둡니다. 여럿이 쓰는 컴퓨터에서 열었으면 다 본 뒤 지워 주세요.</div>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap">' + (canEdit() ? '' : '<button type="button" class="btn solid" data-save="toadm">관리자 암호로 열기</button>') + '<button type="button" class="btn" data-save="forget">이 컴퓨터에서 암호 지우기</button></div>' +
+        (canEdit() ? '<div class="sub" style="font-size:13px;word-break:keep-all">암호를 바꾸려면 자료 시트의 확장 프로그램 &gt; Apps Script에서 Code.gs 맨 위의 연구부 암호나 관리자 암호를 고치고 새 버전으로 배포합니다. 그러면 그 암호로 열던 컴퓨터에서 새 암호를 다시 묻습니다.</div>' : '') + '</div>' : '') + imHtml() +
+      '<div class="sub" style="font-size:12.5px">화면 판: 2026. 12. 31.</div>';
   }
   $('s-main').innerHTML = h;
 }
-function renderAll(){ renderWeek(); renderAreas(); renderMeeting(); renderFind(); renderPrograms(); renderSettings(); renderDrawer(); }
+/* 자료 파일 넣기: 만들어 둔 자료 파일(.json)을 골라 무엇이 들어가는지 보고, '넣기'를 누르면 자료 시트에 적음.
+   시트의 글이 파일에 적힌 '지금 글'과 다르면 그 줄은 건드리지 않고 건너뜀. 같은 파일을 두 번 넣어도 겹치지 않음 */
+var IM = null;   // { d: 파일 내용, off: { 묶음 이름: true }, run, at, total, res, err }
+function imGroups(){ var g = [], m = {}; IM.d.ops.forEach(function(o, i){ if (!m[o.g]){ m[o.g] = { name: o.g, list: [] }; g.push(m[o.g]); } m[o.g].list.push(i); }); return g; }
+function imHtml(){
+  if (!S.edit || !CONFIG.ENDPOINT) return '';
+  var h = '<div class="card form" id="im-card"><h3 style="font-size:18px">자료 파일 넣기</h3>';
+  if (!IM) return h + '<div>받은 자료 파일(.json)을 고르면 무엇이 들어가는지 먼저 보여 줍니다. ‘넣기’를 눌러야 자료 시트에 적힙니다.</div><label>자료 파일<input class="in1" type="file" id="im-file" accept=".json,application/json" style="padding:7px 10px"></label></div>';
+  if (IM.run) return h + '<div>넣는 중입니다. 창을 닫지 마세요. ' + IM.at + ' / ' + IM.total + '</div><div class="im-bar"><i style="width:' + Math.round(IM.at / IM.total * 100) + '%"></i></div></div>';
+  if (IM.res && !IM.err){ var n = function(s){ return IM.res.filter(function(r){ return r.st === s; }).length; }, sk = IM.res.filter(function(r){ return r.st === 'skip'; });
+    return h + '<div><b>다 넣었습니다.</b> 새로 적은 것 ' + n('ok') + '건' + (n('same') ? ' · 이미 있던 것 ' + n('same') + '건' : '') + (sk.length ? ' · 건너뛴 것 ' + sk.length + '건' : '') + '</div>' +
+      (sk.length ? '<div class="sub">건너뛴 것은 시트의 글이 그사이 바뀌었거나 줄을 찾지 못한 것입니다. 필요하면 화면에서 직접 고쳐 주세요.</div><ul class="bul">' + sk.map(function(r){ return '<li>' + esc(r.op.n) + ' <span class="sub">— ' + esc(r.why) + '</span></li>'; }).join('') + '</ul>' : '') +
+      '<div class="sub">되돌리려면 자료 시트의 파일 &gt; 버전 기록을 씁니다.</div><div><button type="button" class="btn" data-save="imoff">닫기</button></div></div>'; }
+  return h + '<div><b>' + esc(IM.d.title) + '</b> <span class="sub">' + esc(IM.d.made) + '</span></div>' + (IM.err ? '<div class="hot">' + esc(IM.err) + '</div>' : '') +
+    '<div>' + imGroups().map(function(g, i){ return '<div class="im-g"><input type="checkbox" id="im-g' + i + '" data-img="' + esc(g.name) + '"' + (IM.off[g.name] ? '' : ' checked') + '><div><label for="im-g' + i + '">' + esc(g.name) + ' ' + g.list.length + '건</label><details class="more"><summary>내용 보기</summary><ul>' + g.list.map(function(k){ var o = IM.d.ops[k]; return '<li>' + esc(o.n) + (o.s ? ' <span class="sub">— ' + esc(o.s) + '</span>' : '') + '</li>'; }).join('') + '</ul></details></div></div>'; }).join('') + '</div>' +
+    '<div class="sub">빼고 싶은 것은 표시를 끄세요. 링크 주소, 계정, 담당, 완료 기록은 건드리지 않습니다.</div><div style="display:flex;gap:8px"><button type="button" class="btn solid" data-save="imrun">넣기</button><button type="button" class="btn" data-save="imoff">취소</button></div></div>';
+}
+function imPick(file){ var fr = new FileReader(); fr.onload = function(){ var d = null; try { d = JSON.parse(fr.result); } catch (e) {}
+    if (!d || d.kind !== 'bm-yoengubu' || !Array.isArray(d.ops) || !d.ops.length){ toast('업무 절차 자료 파일이 아닙니다'); renderSettings(); return; }
+    IM = { d: d, off: {} }; renderSettings(); };
+  fr.onerror = function(){ toast('파일을 읽지 못했습니다'); }; fr.readAsText(file, 'utf-8'); }
+function imRun(){
+  var list = []; imGroups().forEach(function(g){ if (!IM.off[g.name]) list = list.concat(g.list); }); list.sort(function(a, b){ return a - b; });
+  if (!list.length){ toast('넣을 것을 하나 이상 고르세요'); return; }
+  IM.run = true; IM.err = ''; IM.res = []; IM.at = 0; IM.total = list.length; renderSettings();
+  var next = function(){
+    if (IM.at >= list.length) return api({ action: 'read', pw: curPw() }).then(function(j){ IM.run = false; if (j.ok){ D = j.tabs; prepare(); } else renderSettings(); });
+    var part = list.slice(IM.at, IM.at + 30);
+    return api({ action: 'importData', pw: curPw(), ops: part.map(function(i){ return IM.d.ops[i]; }) }).then(function(j){
+      if (!j.ok) throw new Error(/모르는 요청/.test(j.error || '') ? '자료 시트에 붙인 Code.gs가 예전 것입니다. 새 Code.gs로 바꿔 새 버전으로 배포한 뒤 다시 눌러 주세요.' : j.error === 'pw' ? '암호가 맞지 않습니다. 새로고침해서 새 암호를 넣어 주세요.' : j.error || '');
+      j.results.forEach(function(r, k){ IM.res.push({ op: IM.d.ops[part[k]], st: r[0], why: r[1] || '' }); }); IM.at += part.length; renderSettings(); return next(); });
+  };
+  next().catch(function(e){ var at = IM.at; IM.run = false; IM.err = '넣다가 멈췄습니다(' + at + '건까지 넣음). ' + String(e && e.message || e) + ' 다시 ‘넣기’를 누르면 남은 것만 이어서 들어갑니다.'; renderSettings(); });
+}
+function renderAll(){ renderWeek(); renderAreas(); renderMeeting(); renderFind(); renderSettings(); renderDrawer(); }
 
 /* ---------- 저장 ---------- */
 function api(body){
@@ -740,36 +789,20 @@ function api(body){
   return fetch(CONFIG.ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) }).then(function(r){ return r.json(); });
 }
 function write(body, okMsg){
-  body.pw = store.get('proc-edit');
+  body.pw = curPw();
   return api(body).then(function(j){
-    if (!j.ok){ toast(j.error === 'pw' ? '수정 암호가 맞지 않습니다. 설정의 연결에서 다시 넣어 주세요' : '저장하지 못했습니다: ' + (j.error || '')); return false; }
+    if (!j.ok){ toast(j.error === 'pw' ? '저장하지 못했습니다. 암호가 바뀐 것 같습니다. 새로고침해서 새 암호를 넣어 주세요' : '저장하지 못했습니다: ' + (j.error || '')); return false; }
     S.dirty = false; if (okMsg) toast(j.sample ? okMsg + ' (견본 화면이라 저장되지는 않습니다)' : okMsg); return true;
   }, function(){ toast('자료 시트에 닿지 못했습니다. 잠시 뒤 다시 눌러 주세요'); return false; });
 }
 function setCell(tab, o, field, val){ var v = D[tab], c = v[0].indexOf(field); if (c < 0) return; var r = v[o._row - 1]; while (r.length <= c) r.push(''); r[c] = val; }
 
 /* ---------- 화면 전환, 동작 ---------- */
-var VIEWS = ['week', 'areas', 'meeting', 'find', 'programs', 'settings'];
+var VIEWS = ['week', 'areas', 'meeting', 'find', 'settings'];
 function view(){ var v = location.hash.replace('#', '').split('/')[0]; return VIEWS.indexOf(v) < 0 ? 'week' : v; }
 /* 단계 주소: #areas/순서.회차번호.학년도 (회차번호는 그 단계 회차 중 몇 번째인지, 회차가 없으면 0). 한글이 없어 메신저에 붙여도 짧음 */
-var hashReady = false, hashBusy = false, syncedCode = null, canEdit = false;
-/* 완료 표시·수정하기는 수정 암호가 있어야 함. 없으면 설정 > 연결로 보냄 */
-function needPw(msg, retry){ if (!CONFIG.ENDPOINT || store.get('proc-edit')) return false; askPw(msg, retry); return true; }
-function askPw(msg, retry){
-  var old = $('pwbox'); if (old) old.parentNode.removeChild(old);
-  var box = document.createElement('div'); box.id = 'pwbox'; box.className = 'pwbox';
-  box.innerHTML = '<div class="card form" role="dialog" aria-modal="true" aria-label="수정 암호"><h3 style="font-size:18px">수정 암호</h3><div class="sub">' + esc(msg) + ' 한 번 넣으면 이 컴퓨터에 기억해 둡니다.</div><label>암호<input class="in1" id="pwbox-in" type="password" autocomplete="off"></label><div class="hot" id="pwbox-err" style="font-size:13px;min-height:18px"></div><div style="display:flex;gap:8px"><button type="button" class="btn solid" id="pwbox-ok">확인</button><button type="button" class="btn" id="pwbox-no">취소</button></div></div>';
-  document.body.appendChild(box); var inp = $('pwbox-in'), close = function(){ if (box.parentNode) box.parentNode.removeChild(box); };
-  var go = function(){ var v = inp.value; if (!v){ inp.focus(); return; } $('pwbox-ok').disabled = true;
-    api({ action: 'read', pw: v }).then(function(j){
-      if (j.ok && j.edit){ store.set('proc-edit', v); canEdit = true; D = j.tabs; close(); prepare(); toast('수정 암호를 확인했습니다'); if (retry) retry(); }
-      else { $('pwbox-ok').disabled = false; $('pwbox-err').textContent = j.ok ? '암호가 맞지 않습니다' : '확인하지 못했습니다: ' + (j.error || ''); inp.select(); }
-    }, function(){ $('pwbox-ok').disabled = false; $('pwbox-err').textContent = '자료 시트에 닿지 못했습니다. 잠시 뒤 다시 눌러 주세요'; }); };
-  $('pwbox-ok').addEventListener('click', go); $('pwbox-no').addEventListener('click', close);
-  box.addEventListener('click', function(e){ if (e.target === box) close(); });
-  inp.addEventListener('keydown', function(e){ if (e.key === 'Enter') go(); else if (e.key === 'Escape') close(); }); inp.focus();
-}
-function reclick(attr, val){ return function(){ var b = Array.prototype.filter.call(document.querySelectorAll('[data-' + attr + ']'), function(x){ return x.dataset[attr] === val; })[0]; if (b) b.click(); }; }
+var hashReady = false, hashBusy = false, syncedCode = null;
+function needPw(){ if (!CONFIG.ENDPOINT || curPw()) return false; lock(); return true; }
 function hasBase(st){ return !!st['기준일 이름'] && st['기준일 이름'] !== '없음'; }
 function selOcc(){ return S.sel && occ ? occ.filter(function(x){ return key(x) === S.sel; })[0] : null; }
 function codeOf(o){ var n = String(o.step['순서'] || '').trim(), i = 0; if (!/^\d+$/.test(n)) return '';
@@ -800,12 +833,12 @@ function show(){
 function soft(){ renderWeek(); renderAreas(); renderDrawer(); }
 document.addEventListener('click', function(e){
   var t = e.target, c = function(sel){ return t.closest ? t.closest(sel) : null; }, el;
-  if ((el = c('[data-done]'))){ e.preventDefault(); if (needPw('완료 표시는 수정 암호가 있어야 합니다.', reclick('done', el.dataset.done))) return; var o = occ.filter(function(x){ return key(x) === el.dataset.done; })[0], k = dkey(o), nv = !doneSet[k];
+  if ((el = c('[data-done]'))){ e.preventDefault(); if (needPw()) return; var o = occ.filter(function(x){ return key(x) === el.dataset.done; })[0], k = dkey(o), nv = !doneSet[k];
     var cs0 = chkStr(o), part = cs0.indexOf('O') >= 0 && cs0.indexOf('X') >= 0, state = nv ? '완료' : part ? '진행 중' : '', body = { done: nv, state: state };   // 완료를 풀면 체크해 둔 것은 남김(다 체크돼 있었으면 비움)
     if (!nv && !part){ body.checks = ''; delete chkSet[k]; }
     doneSet[k] = nv; if (state === '진행 중') startSet[k] = iso(today()); else if (!nv) delete startSet[k]; S.keep = true; soft();
     doneWrite(o, body, nv ? '완료로 표시했습니다' : '완료를 취소했습니다'); return; }
-  if ((el = c('[data-chk]'))){ e.preventDefault(); var oc = selOcc(); if (!oc) return; if (needPw('체크 표시는 수정 암호가 있어야 합니다.', reclick('chk', el.dataset.chk))) return;
+  if ((el = c('[data-chk]'))){ e.preventDefault(); var oc = selOcc(); if (!oc) return; if (needPw()) return;
     var kc = dkey(oc), arr = chkArr(oc), wasDone = !!doneSet[kc]; arr[+el.dataset.chk] = !arr[+el.dataset.chk];
     var all = arr.every(Boolean), any = arr.some(Boolean), str = any ? arr.map(function(v){ return v ? 'O' : 'X'; }).join('') : '', cst = all ? '완료' : any ? '진행 중' : '';
     if (str) chkSet[kc] = str; else delete chkSet[kc]; doneSet[kc] = all; if (cst === '진행 중') startSet[kc] = startSet[kc] || iso(today()); else delete startSet[kc]; S.keep = true; soft();
@@ -858,14 +891,14 @@ document.addEventListener('click', function(e){
   if ((el = c('[data-mgo]'))){ S.month = el.dataset.mgo; S.fe = null; location.hash = '#meeting'; renderMeeting(); return; }
   if ((el = c('[data-fk]'))){ S.fkind = el.dataset.fk; S.fsel = null; renderFind(); return; }
   if ((el = c('[data-res]'))){ S.fsel = +el.dataset.res; S.me = null; renderFind(); return; }
-  if ((el = c('[data-pa]'))){ S.parea = el.dataset.pa; renderPrograms(); return; }
   if ((el = c('[data-sp]'))){ S.spage = el.dataset.sp; renderSettings(); return; }
-  if ((el = c('[data-prog]'))){ S.parea = ''; renderPrograms(); setTimeout(function(){ var n = document.querySelector('.pc[data-name="' + el.dataset.prog.replace(/"/g, '\\"') + '"]'); if (n) n.scrollIntoView({ block: 'center' }); }, 80); return; }
 });
 document.addEventListener('input', function(e){ var t = e.target; if (!t.matches) return;
   if (t.matches('.le textarea') && S.fe){ (t.dataset.l === '2' ? S.fe.lines2 : S.fe.lines)[+t.dataset.li] = t.value; t.style.height = 'auto'; t.style.height = (t.scrollHeight + 2) + 'px'; }
   if (t.id === 'fe-a' || t.id === 'fe-b') daysHint(); });
-document.addEventListener('change', function(e){ if (e.target.id === 'ef' + EDITF.map(function(f){ return f[0]; }).indexOf('기준일 이름')){ var on = e.target.value === '개학일' || e.target.value === '방학식'; Array.prototype.forEach.call(document.querySelectorAll('#drawer label.sem2'), function(l){ l.style.display = on ? '' : 'none'; }); }
+document.addEventListener('change', function(e){ if (e.target.id === 'im-file'){ if (e.target.files && e.target.files[0]) imPick(e.target.files[0]); return; }
+  if (e.target.dataset && e.target.dataset.img && IM){ if (e.target.checked) delete IM.off[e.target.dataset.img]; else IM.off[e.target.dataset.img] = true; return; }
+  if (e.target.id === 'ef' + EDITF.map(function(f){ return f[0]; }).indexOf('기준일 이름')){ var on = e.target.value === '개학일' || e.target.value === '방학식'; Array.prototype.forEach.call(document.querySelectorAll('#drawer label.sem2'), function(l){ l.style.display = on ? '' : 'none'; }); }
   if (e.target.dataset && e.target.dataset.combo){ var ni = $(e.target.id + '-new'); ni.style.display = e.target.value === '__new' ? '' : 'none'; if (e.target.value === '__new') ni.focus(); }
   if (e.target.id === 'fe-none'){ ['fe-a', 'fe-b'].forEach(function(i){ if ($(i)) $(i).disabled = e.target.checked; }); }
   if (e.target.name === 'fe-scope' || e.target.id === 'fe-a' || e.target.id === 'fe-b' || e.target.id === 'fe-none') daysHint(); });
@@ -873,8 +906,10 @@ document.addEventListener('toggle', function(e){ if (e.target && e.target.id ===
 document.addEventListener('keydown', function(e){ if (!e.target.matches) return; if (e.key === 'Enter' && e.target.matches('.row,.res')) e.target.click();
   if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.chk[data-chk]')){ e.preventDefault(); e.target.click(); } });
 function save(kind, arg){
-  if (kind === 'pw'){ store.set('proc-edit', $('edit-pw').value); if (!CONFIG.ENDPOINT){ toast('이 컴퓨터에 기억해 두었습니다'); return; } load(true); return; }
-  if (kind === 'forget'){ store.set('proc-edit', ''); store.set('proc-read', ''); if (CONFIG.ENDPOINT){ location.reload(); return; } renderSettings(); toast('기억한 암호를 지웠습니다'); return; }
+  if (kind === 'toadm'){ lock('', true); return; }
+  if (kind === 'forget'){ keepPw(''); store.set('proc-read', ''); location.reload(); return; }
+  if (kind === 'imrun'){ imRun(); return; }
+  if (kind === 'imoff'){ IM = null; renderSettings(); return; }
   if (kind === 'feclear'){ var co = occ.filter(function(x){ return key(x) === S.sel; })[0]; if (!co || !co.adj) return;
     write({ action: 'setAdjust', year: S.year, area: co.step['영역'], round: rname(co), step: co.step['단계 이름'], start: '', end: '' }, co.none ? '상시를 풀었습니다. 다시 예상 날짜로 보입니다' : '정한 날짜를 지웠습니다. 다시 예상 날짜로 보입니다').then(function(ok){ if (!ok) return;
       var v = D['날짜 조정'], hd = v[0]; v.slice(1).forEach(function(r){ if (String(r[hd.indexOf('학년도')]) === S.year && r[hd.indexOf('회차')] === rname(co) && r[hd.indexOf('단계 이름')] === co.step['단계 이름']){ r[hd.indexOf('확정 날짜(시작)')] = ''; r[hd.indexOf('확정 날짜(끝)')] = ''; } });
@@ -948,7 +983,7 @@ function save(kind, arg){
       prepare(); }); return; }
   if (kind === 'msg' || kind === 'msghide'){ var mo = S.me === 'new' || S.me == null ? null : msgs[+S.me], MV = D['메시지'], MH = MV[0];
     if (kind === 'msghide'){ if (!mo) return; write({ action: 'saveMsg', title: mo['제목'], fields: { '숨김': '숨김' } }, '메시지를 숨겼습니다. 자료 시트에서 되돌릴 수 있습니다').then(function(ok){ if (!ok) return; setCell('메시지', mo, '숨김', '숨김'); S.me = null; S.fsel = null; prepare(); }); return; }
-    var mf2 = { '제목': $('me-t').value.trim(), '연결 단계': $('me-s').value, '받는 사람': $('me-r').value.trim(), '보낸 날(참고)': $('me-d').value.trim(), '첨부·비고': $('me-n').value.trim(), '본문': $('me-b').value.replace(/\s+$/, '') };
+    var mf2 = { '제목': $('me-t').value.trim(), '연결 단계': $('me-s').value, '보낸 사람': $('me-f').value.trim(), '받는 사람': $('me-r').value.trim(), '보낸 날(참고)': $('me-d').value.trim(), '첨부·비고': $('me-n').value.trim(), '본문': $('me-b').value.replace(/\s+$/, '') };
     if (!mf2['제목']){ toast('제목을 적어 주세요'); return; } if (!mf2['본문']){ toast('본문을 적어 주세요'); return; }
     if (msgs.some(function(x){ return x !== mo && x['제목'] === mf2['제목']; })){ toast('같은 제목의 메시지가 이미 있습니다'); return; }
     var sst = steps.filter(function(x){ return x['단계 이름'] === mf2['연결 단계']; })[0]; if (sst) mf2['영역'] = sst['영역'];
@@ -981,11 +1016,11 @@ function save(kind, arg){
 }
 function paintEdit(){ $('editbar').hidden = !S.edit; renderSettings(); renderAreas(); renderMeeting(); renderDrawer(); fit(); }
 $('edit-btn').addEventListener('click', function(){
-  if (!S.edit && needPw('내용을 고치려면 수정 암호가 있어야 합니다.', function(){ $('edit-btn').click(); })) return;
+  if (!S.edit && !canEdit()) return;
   if (S.edit && (S.fe != null || S.me != null || S.form != null || S.dirty) && !(S.offAsk && Date.now() - S.offAsk < 8000)){ S.offAsk = Date.now(); toast('저장하지 않은 내용이 있을 수 있습니다. 그대로 끝내려면 ‘수정 완료’를 한 번 더 누르세요'); return; }
   S.offAsk = 0; S.dirty = false; S.fe = null; S.me = null; S.form = null; S.edit = !S.edit; paintEdit();
 });
-document.addEventListener('input', function(e){ var t = e.target; if (S.edit && t && t.matches && t.matches('main input, main textarea, main select, #drawer input, #drawer textarea, #drawer select') && t.id !== 'q' && t.type !== 'radio' && t.type !== 'checkbox') S.dirty = true; });
+document.addEventListener('input', function(e){ var t = e.target; if (S.edit && t && t.matches && t.matches('main input, main textarea, main select, #drawer input, #drawer textarea, #drawer select') && t.id !== 'q' && t.type !== 'radio' && t.type !== 'checkbox' && t.type !== 'file') S.dirty = true; });
 
 $('year').addEventListener('change', function(){ S.year = this.value; S.round = {}; S.sel = null; build(); });
 $('q').addEventListener('input', function(){ S.fsel = null; S.fkind = ''; renderFind(); });
@@ -996,15 +1031,32 @@ function loading(on, err){ var el = $('loading'); clearTimeout(ldTimer); if (!on
   el.hidden = false; $('main').style.display = 'none'; $('ld-msg').className = 'ld-msg' + (err ? ' err' : ''); $('ld-msg').textContent = err || '자료를 불러오는 중입니다'; $('ld-act').hidden = !err; $('ld-list').hidden = !!err;
   if (!err) ldTimer = setTimeout(function(){ $('ld-msg').textContent = '평소보다 오래 걸리고 있습니다. 조금만 기다려 주세요'; }, 8000); }
 function boot(data, note){ booted = true; loading(false); D = data; S.wv = store.get('proc-wv') === 'time' ? 'time' : 'area'; if (note){ $('banner').hidden = false; $('banner').textContent = note; } $('main').style.display = ''; prepare(); hashReady = true; show(); }
-/* 자료 읽기: 암호 없이 읽고, 기억해 둔 수정 암호가 맞으면 '계정' 탭도 함께 받음 */
-function load(check){
+/* 암호 묻는 화면 */
+var lockSw = false;   // 연구부 암호로 열어 둔 화면에서 관리자 암호로 바꾸는 중인지
+function lock(msg, sw){ loading(false); lockSw = !!sw; document.body.classList.add('locked'); $('lock-in').value = ''; $('lock-x').hidden = !sw;
+  $('lock-t').textContent = sw ? '관리자 암호를 넣어 주세요' : '암호를 넣어 주세요';
+  $('lock-s').innerHTML = sw ? '내용 수정, 자료 파일 넣기, 계정 보기를 할 수 있습니다.' : '연구부 선생님만 보는 페이지입니다.<br>한 번 넣으면 이 컴퓨터에서는 다시 묻지 않습니다.';
+  $('main').style.display = 'none'; $('lock').hidden = false; $('lock-err').textContent = msg || ''; $('lock-ok').disabled = false; $('lock-ok').textContent = '열기'; $('lock-in').focus(); }
+$('lock-form').addEventListener('submit', function(e){ e.preventDefault(); var v = $('lock-in').value; if (!v){ $('lock-in').focus(); return; }
+  $('lock-ok').disabled = true; $('lock-ok').textContent = '자료를 불러오는 중입니다'; $('lock-err').textContent = '';
+  var bad = function(m){ $('lock-ok').disabled = false; $('lock-ok').textContent = '열기'; $('lock-err').textContent = m; $('lock-in').select(); };
+  api({ action: 'read', pw: v }).then(function(j){
+    var role = roleOf(j);
+    if (role && !(lockSw && role !== 'edit')){ S.adm = role === 'edit'; keepPw(v); unlock(); boot(j.tabs); }
+    else bad(role ? '연구부 암호입니다. 관리자 암호를 넣어 주세요.' : j.ok || j.error === 'pw' ? '암호가 맞지 않습니다.' : '확인하지 못했습니다: ' + (j.error || ''));
+  }, function(){ bad('자료 시트에 닿지 못했습니다. 잠시 뒤 다시 눌러 주세요.'); }); });
+function unlock(){ lockSw = false; $('lock-in').value = ''; $('lock').hidden = true; document.body.classList.remove('locked'); $('main').style.display = ''; }
+$('lock-x').addEventListener('click', unlock);
+/* 자료 읽기: 암호가 맞아야 자료가 옴. 기억해 둔 암호가 없거나 바뀌었으면 암호 묻는 화면으로 */
+function load(){
+  if (!curPw()){ lock(); return; }
   if (!booted) loading(true);
-  var fail = function(msg){ if (booted){ toast(msg); return; } loading(true, msg); };   // 이미 화면이 떠 있으면(암호 확인 때) 알림만
-  api({ action: 'read', pw: store.get('proc-edit') }).then(function(j){
+  var fail = function(msg){ if (booted){ toast(msg); return; } loading(true, msg); };
+  api({ action: 'read', pw: curPw() }).then(function(j){
+    var role = roleOf(j);
+    if (j.error === 'pw' || (j.ok && !role)){ keepPw(''); lock('기억해 둔 암호가 맞지 않습니다. 새 암호를 넣어 주세요.'); return; }
     if (!j.ok){ fail('자료를 읽지 못했습니다' + (j.error ? ': ' + j.error : '') + '. 잠시 뒤 다시 시도해 주세요.'); return; }
-    canEdit = !!j.edit; if (!canEdit) store.set('proc-edit', '');   // 맞지 않는 암호는 기억하지 않음
-    boot(j.tabs);
-    if (check) toast(canEdit ? '수정 암호를 확인했습니다. 이 컴퓨터에 기억해 둡니다' : '수정 암호가 맞지 않습니다');
+    S.adm = role === 'edit'; boot(j.tabs);
   }, function(){ fail('자료를 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.'); });
 }
 $('ld-retry').addEventListener('click', function(){ load(); });
